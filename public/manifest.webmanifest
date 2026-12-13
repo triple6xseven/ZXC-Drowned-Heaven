@@ -1,0 +1,15 @@
+{
+  "id":"./",
+  "name":"ZXC — The Drowned Heaven",
+  "short_name":"ZXC",
+  "description":"An ocean beyond gravity.",
+  "start_url":"./",
+  "scope":"./",
+  "display":"standalone",
+  "background_color":"#010507",
+  "theme_color":"#010507",
+  "icons":[
+    {"src":"./icons/ray-192.png","sizes":"192x192","type":"image/png"},
+    {"src":"./icons/ray-512.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}
+  ]
+}

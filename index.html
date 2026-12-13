@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#010507">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="ZXC">
+  <meta name="description" content="Swim beneath a cathedral, follow a manta or drift above the sea. A world of five connected ocean dreams, playable offline.">
+  <link rel="icon" type="image/svg+xml" href="./icons/mark.svg">
+  <link rel="apple-touch-icon" sizes="180x180" href="./icons/ray-180.png">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="stylesheet" href="./src/style.css">
+  <title>ZXC — The Drowned Heaven</title>
+</head>
+<body>
+  <canvas id="ocean" aria-label="The Drowned Heaven, interactive underwater world"></canvas>
+  <div id="cover">
+    <div class="title">
+      <svg viewBox="0 0 180 62" class="crest" fill="none" stroke="currentColor" aria-hidden="true">
+        <path d="M66 38a25 25 0 1 1 48 0M17 29h32m82 0h32M3 29h6m162 0h6M90 13v13m-5-7h10" stroke-opacity=".75"/>
+        <path fill="currentColor" stroke="none" d="M90 59l-3-15Q74 42 61 24Q56 19 46 18Q60 16 73 24Q85 31 90 28Q95 31 107 24Q120 16 134 18Q123 20 119 24Q105 42 93 44Z"/>
+      </svg>
+      <h1>ZXC</h1>
+      <h2>The Drowned Heaven</h2>
+      <p>An ocean beyond gravity.</p>
+    </div>
+    <div class="start">
+      <button id="enter" disabled>Enter the Dream</button>
+      <div id="loading" role="status">Waking the ocean</div>
+    </div>
+  </div>
+  <button class="circle" id="open" aria-label="Open settings" aria-controls="settings" hidden>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" aria-hidden="true"><path d="M2 7h6m4 0h10M2 17h10m4 0h6"/><circle cx="10" cy="7" r="2"/><circle cx="14" cy="17" r="2"/></svg>
+  </button>
+  <div id="location" role="status"></div>
+  <div id="hint"></div>
+  <pre id="stats" hidden></pre>
+  <button id="timer" hidden></button>
+  <button id="upgrade" hidden>Update available · Apply</button>
+  <dialog id="settings" aria-labelledby="heading">
+    <header><h2 id="heading">Dive settings</h2><button class="circle" id="close" aria-label="Close settings">×</button></header>
+    <div class="body">
+      <label>Camera<select id="mode"></select></label>
+      <label>Atmosphere<select id="preset"></select></label>
+      <section id="map"><span id="visited"></span><small id="places"></small></section>
+      <details>
+        <summary>Movement</summary>
+        <label>Sensitivity<input id="sensitivity" type="range" min=".3" max="2" step=".05"></label>
+        <label>Motion comfort<input id="comfort" type="checkbox"></label>
+        <label>Virtual joystick<input id="joystick" type="checkbox"></label>
+        <label>Gyroscope<input id="gyro" type="checkbox"></label>
+        <small id="permission"></small>
+        <button id="reset">Return to the Sanctuary</button>
+      </details>
+      <details>
+        <summary>Sound</summary>
+        <label>Silent mode<input id="mute" type="checkbox"></label>
+        <label>Music<input id="music" type="range" min="0" max="1" step=".01"></label>
+        <label>Ambience<input id="ambience" type="range" min="0" max="1" step=".01"></label>
+        <label>Creatures<input id="creatures" type="range" min="0" max="1" step=".01"></label>
+      </details>
+      <details>
+        <summary>Rendering</summary>
+        <label>Quality<select id="profile"></select></label>
+        <label>Frame target<output>60 FPS</output></label>
+        <small>Adaptive lowers detail when frames exceed 20 ms. Battery keeps the same frame target with the lightest effects.</small>
+      </details>
+      <details>
+        <summary>Offline world</summary>
+        <small>In Safari, choose Share → Add to Home Screen. Open the installed app online, then save the world here.</small>
+        <button id="download" disabled>Download Entire World</button>
+        <progress id="progress" max="1" hidden></progress>
+        <small id="offline">Preparing offline storage…</small>
+      </details>
+      <details>
+        <summary>Performance Observatory</summary>
+        <label>Live statistics<input id="overlay" type="checkbox"></label>
+        <label>Benchmark<select id="duration"><option value="60">1 minute</option><option value="300">5 minutes</option><option value="900">15 minutes</option></select></label>
+        <button id="run">Start benchmark</button>
+        <button id="export">Export JSON report</button>
+        <small id="results"></small>
+      </details>
+      <details>
+        <summary>How to explore</summary>
+        <small>Drag the left third to swim and the rest to look. Use the arrows to change depth. Tap or hold the water, or tap a nearby ray, whale or jellyfish to follow it. Move to leave an automatic journey.</small>
+        <small>Find the cathedral beyond the first arch. The forest lies to the right, with the abyss just beyond. Rise above the waves to reach the sky.</small>
+        <small>On desktop, use WASD, E or Space to rise, Q or C to dive, Shift for speed and mouse drag or arrows to look. Esc opens settings. H toggles the interface.</small>
+      </details>
+      <button id="hide">Hide interface</button>
+      <small>Double-tap anywhere to show the controls again.</small>
+    </div>
+  </dialog>
+  <div id="error" role="alert" hidden></div>
+  <script type="module" src="./src/main.ts"></script>
+</body>
+</html>

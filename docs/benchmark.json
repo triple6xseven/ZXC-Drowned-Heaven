@@ -1,0 +1,468 @@
+{
+  "engine": "chromium",
+  "gpu": "ANGLE (AMD, AMD Radeon(TM) Graphics (0x00001636) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "runs": [
+    {
+      "name": "Adaptive",
+      "result": {
+        "date": "2026-12-13T07:00:14.218Z",
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/160.0.0.0 Safari/537.36",
+        "currentFPS": 60.24,
+        "frameMs": 16.6,
+        "minWindowFPS": 55.99,
+        "windowsBelow50": 0,
+        "framesOver20ms": 3,
+        "frames": 3594,
+        "averageFPS": 59.89,
+        "p50Ms": 16.7,
+        "p95Ms": 17,
+        "p99Ms": 17.2,
+        "worstFrameMs": 66.6,
+        "sessionAverageFPS": 59.89,
+        "updateMs": 0.5,
+        "submissionMsEstimate": 0.65,
+        "gpuMs": 3.17,
+        "drawCalls": 28,
+        "triangles": 146246,
+        "creatures": 201,
+        "particles": 1569,
+        "chunks": 5,
+        "textures": 2,
+        "estimatedResourceMiB": 14.64,
+        "resolution": [
+          1183,
+          546
+        ],
+        "profile": "Adaptive",
+        "level": 6,
+        "target": 60,
+        "history": [
+          {
+            "at": "2026-12-13T06:59:36.989Z",
+            "from": 4,
+            "to": 5,
+            "p95Ms": 17,
+            "averageFPS": 60.01
+          },
+          {
+            "at": "2026-12-13T06:59:59.787Z",
+            "from": 5,
+            "to": 6,
+            "p95Ms": 16.9,
+            "averageFPS": 60
+          }
+        ],
+        "contextLosses": 0,
+        "routeSeed": 5920835,
+        "elapsed": 60.01,
+        "complete": true
+      },
+      "samples": [
+        {
+          "time": 7.06233333333335,
+          "xyz": [
+            1,
+            4,
+            -16
+          ],
+          "triangles": 171982,
+          "calls": 25,
+          "MiB": 14.46,
+          "geometries": 34,
+          "level": 4,
+          "gpuMs": 4.63,
+          "averageFPS": 60
+        },
+        {
+          "time": 12.078333333333351,
+          "xyz": [
+            1,
+            5,
+            -41
+          ],
+          "triangles": 106128,
+          "calls": 16,
+          "MiB": 13.19,
+          "geometries": 29,
+          "level": 4,
+          "gpuMs": 2.74,
+          "averageFPS": 60.01
+        },
+        {
+          "time": 17.09453333333332,
+          "xyz": [
+            15,
+            5,
+            -54
+          ],
+          "triangles": 112860,
+          "calls": 18,
+          "MiB": 13.07,
+          "geometries": 30,
+          "level": 4,
+          "gpuMs": 1.81,
+          "averageFPS": 60
+        },
+        {
+          "time": 22.11053333333319,
+          "xyz": [
+            45,
+            -31,
+            -67
+          ],
+          "triangles": 62834,
+          "calls": 12,
+          "MiB": 12.01,
+          "geometries": 24,
+          "level": 4,
+          "gpuMs": 16.16,
+          "averageFPS": 60.01
+        },
+        {
+          "time": 27.126733333333085,
+          "xyz": [
+            35,
+            -26,
+            -62
+          ],
+          "triangles": 62886,
+          "calls": 13,
+          "MiB": 13.25,
+          "geometries": 22,
+          "level": 5,
+          "gpuMs": 16.34,
+          "averageFPS": 60.01
+        },
+        {
+          "time": 32.143133333333,
+          "xyz": [
+            41,
+            7,
+            -34
+          ],
+          "triangles": 146010,
+          "calls": 23,
+          "MiB": 13.95,
+          "geometries": 30,
+          "level": 5,
+          "gpuMs": 2.24,
+          "averageFPS": 60.01
+        },
+        {
+          "time": 37.1592333333332,
+          "xyz": [
+            30,
+            9,
+            -9
+          ],
+          "triangles": 138956,
+          "calls": 19,
+          "MiB": 13.71,
+          "geometries": 28,
+          "level": 5,
+          "gpuMs": 13.89,
+          "averageFPS": 60
+        },
+        {
+          "time": 42.175233333333466,
+          "xyz": [
+            -2,
+            3,
+            6
+          ],
+          "triangles": 168556,
+          "calls": 31,
+          "MiB": 14.27,
+          "geometries": 32,
+          "level": 5,
+          "gpuMs": 11.41,
+          "averageFPS": 60.01
+        },
+        {
+          "time": 47.19133333333371,
+          "xyz": [
+            0,
+            23,
+            11
+          ],
+          "triangles": 191532,
+          "calls": 34,
+          "MiB": 14.99,
+          "geometries": 36,
+          "level": 5,
+          "gpuMs": 16.82,
+          "averageFPS": 60.01
+        },
+        {
+          "time": 52.2077333333339,
+          "xyz": [
+            -4,
+            42,
+            -9
+          ],
+          "triangles": 86970,
+          "calls": 9,
+          "MiB": 15.89,
+          "geometries": 33,
+          "level": 6,
+          "gpuMs": 1.66,
+          "averageFPS": 60
+        },
+        {
+          "time": 57.22363333333408,
+          "xyz": [
+            1,
+            33,
+            11
+          ],
+          "triangles": 102086,
+          "calls": 15,
+          "MiB": 15.89,
+          "geometries": 33,
+          "level": 6,
+          "gpuMs": 1.63,
+          "averageFPS": 60
+        },
+        {
+          "time": 62.23983333333432,
+          "xyz": [
+            0,
+            4,
+            14
+          ],
+          "triangles": 145830,
+          "calls": 28,
+          "MiB": 14.64,
+          "geometries": 31,
+          "level": 6,
+          "gpuMs": 3.17,
+          "averageFPS": 60
+        }
+      ]
+    },
+    {
+      "name": "Smooth",
+      "result": {
+        "date": "2026-12-13T07:01:14.545Z",
+        "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/160.0.0.0 Safari/537.36",
+        "currentFPS": 60.24,
+        "frameMs": 16.6,
+        "minWindowFPS": 56,
+        "windowsBelow50": 0,
+        "framesOver20ms": 3,
+        "frames": 3593,
+        "averageFPS": 59.87,
+        "p50Ms": 16.7,
+        "p95Ms": 17,
+        "p99Ms": 17.2,
+        "worstFrameMs": 83.4,
+        "sessionAverageFPS": 59.87,
+        "updateMs": 0.44,
+        "submissionMsEstimate": 0.65,
+        "gpuMs": 1.42,
+        "drawCalls": 27,
+        "triangles": 107014,
+        "creatures": 96,
+        "particles": 748,
+        "chunks": 5,
+        "textures": 2,
+        "estimatedResourceMiB": 9.63,
+        "resolution": [
+          896,
+          414
+        ],
+        "profile": "Smooth",
+        "level": 2,
+        "target": 60,
+        "history": [],
+        "contextLosses": 0,
+        "routeSeed": 5920835,
+        "elapsed": 60.01,
+        "complete": true
+      },
+      "samples": [
+        {
+          "time": 67.38963333333437,
+          "xyz": [
+            1,
+            4,
+            -16
+          ],
+          "triangles": 116876,
+          "calls": 25,
+          "MiB": 10.74,
+          "geometries": 34,
+          "level": 2,
+          "gpuMs": 1.25,
+          "averageFPS": 60.01
+        },
+        {
+          "time": 72.40543333333422,
+          "xyz": [
+            1,
+            5,
+            -41
+          ],
+          "triangles": 81130,
+          "calls": 16,
+          "MiB": 10.39,
+          "geometries": 30,
+          "level": 2,
+          "gpuMs": 1.27,
+          "averageFPS": 60.01
+        },
+        {
+          "time": 77.40523333333422,
+          "xyz": [
+            15,
+            5,
+            -54
+          ],
+          "triangles": 81000,
+          "calls": 15,
+          "MiB": 10.11,
+          "geometries": 27,
+          "level": 2,
+          "gpuMs": 1.51,
+          "averageFPS": 60
+        },
+        {
+          "time": 82.42113333333391,
+          "xyz": [
+            45,
+            -31,
+            -67
+          ],
+          "triangles": 49500,
+          "calls": 11,
+          "MiB": 9,
+          "geometries": 22,
+          "level": 2,
+          "gpuMs": 1.81,
+          "averageFPS": 60.01
+        },
+        {
+          "time": 87.43723333333405,
+          "xyz": [
+            34,
+            -27,
+            -62
+          ],
+          "triangles": 48580,
+          "calls": 11,
+          "MiB": 9,
+          "geometries": 22,
+          "level": 2,
+          "gpuMs": 0.95,
+          "averageFPS": 60.01
+        },
+        {
+          "time": 92.45373333333386,
+          "xyz": [
+            41,
+            7,
+            -34
+          ],
+          "triangles": 100104,
+          "calls": 20,
+          "MiB": 9.86,
+          "geometries": 28,
+          "level": 2,
+          "gpuMs": 0.97,
+          "averageFPS": 60
+        },
+        {
+          "time": 97.47003333333379,
+          "xyz": [
+            30,
+            9,
+            -9
+          ],
+          "triangles": 114102,
+          "calls": 19,
+          "MiB": 9.93,
+          "geometries": 29,
+          "level": 2,
+          "gpuMs": 1.46,
+          "averageFPS": 60.01
+        },
+        {
+          "time": 102.48593333333359,
+          "xyz": [
+            -2,
+            3,
+            6
+          ],
+          "triangles": 115776,
+          "calls": 28,
+          "MiB": 9.84,
+          "geometries": 30,
+          "level": 2,
+          "gpuMs": 2.27,
+          "averageFPS": 60.01
+        },
+        {
+          "time": 107.50203333333347,
+          "xyz": [
+            0,
+            23,
+            11
+          ],
+          "triangles": 130568,
+          "calls": 29,
+          "MiB": 10.34,
+          "geometries": 33,
+          "level": 2,
+          "gpuMs": 1.39,
+          "averageFPS": 60
+        },
+        {
+          "time": 112.51843333333329,
+          "xyz": [
+            -4,
+            42,
+            -9
+          ],
+          "triangles": 56090,
+          "calls": 10,
+          "MiB": 10.05,
+          "geometries": 31,
+          "level": 2,
+          "gpuMs": 0.72,
+          "averageFPS": 60.01
+        },
+        {
+          "time": 117.53463333333325,
+          "xyz": [
+            1,
+            33,
+            11
+          ],
+          "triangles": 67622,
+          "calls": 15,
+          "MiB": 10.05,
+          "geometries": 31,
+          "level": 2,
+          "gpuMs": 0.74,
+          "averageFPS": 59.02
+        },
+        {
+          "time": 122.55063333333354,
+          "xyz": [
+            0,
+            4,
+            14
+          ],
+          "triangles": 106806,
+          "calls": 27,
+          "MiB": 9.63,
+          "geometries": 30,
+          "level": 2,
+          "gpuMs": 1.47,
+          "averageFPS": 60
+        }
+      ]
+    }
+  ],
+  "issues": []
+}
