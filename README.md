@@ -41,7 +41,7 @@ From the Floating Sanctuary, swim straight through the arch into the Cathedral o
 
 **Free Dive** starts in manual control. **Lucid Dream** plans a changing voyage. **Sanctuary** drifts close to the current view. **Creature Companion** selects a nearby animal. **Abyss** takes the deep route. **Endless Drift** moves continuously. **Photo Mode** hides the controls and suppresses touch waves for composition.
 
-The eight atmospheres are Azure Heaven, Golden Hour, Violet Dream, Midnight Ocean, Emerald Sanctuary, Crimson Eclipse, Pure Abyss and Aurora Waters. Start with **Adaptive** for a 60 FPS target. The minimum goal of 50 FPS still requires measurement on iPhone XS Max.
+The eight atmospheres are Azure Heaven, Golden Hour, Violet Dream, Midnight Ocean, Emerald Sanctuary, Crimson Eclipse, Pure Abyss and Aurora Waters. Start with **Adaptive**. In the [recorded one-minute desktop Chromium run](docs/benchmark.json), Adaptive averaged 59.89 FPS; its slowest complete one-second window was 55.99 FPS. That measures a Windows Radeon GPU, not an iPhone. Use the [device checklist](IOS-COMPATIBILITY.md) to compare your own run.
 
 ## Local setup
 
